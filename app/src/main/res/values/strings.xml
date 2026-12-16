@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UTEQ App</string>
+
+    <!-- Inicio -->
+    <string name="secciones">Secciones</string>
+    <string name="siguenos">Síguenos</string>
+    <string name="red_youtube">YouTube</string>
+    <string name="red_facebook">Facebook</string>
+    <string name="red_tiktok">TikTok</string>
+
+    <!-- Revistas -->
+    <string name="elige_revista">Elige un tipo de revista</string>
+    <string name="rev_mensual">Revista Mensual</string>
+    <string name="rev_mensual_sub">Ediciones mensuales de la UTEQ</string>
+    <string name="rev_cientificas">Revistas Científicas</string>
+    <string name="rev_cientificas_sub">Artículos de las revistas académicas UTEQ</string>
+
+    <!-- Redes -->
+    <string name="redes_intro">Sigue a la UTEQ en sus canales oficiales.</string>
+    <string name="tiktok_sub">Videos cortos de la vida universitaria</string>
+    <string name="youtube_sub">Resúmenes semanales y eventos</string>
+    <string name="facebook_sub">Comunidad y avisos</string>
+
+    <!-- Tarjetas -->
+    <string name="leer_noticia">Leer noticia ›</string>
+    <string name="ver_video">Ver video ›</string>
+    <string name="ver_revista">Ver revista ›</string>
+    <string name="ver_ediciones">Ver ediciones ›</string>
+    <string name="ver_articulos">Ver artículos ›</string>
+    <string name="toca_resumen">Toca la tarjeta para ver el resumen</string>
+    <string name="pdf">PDF</string>
+    <string name="html">HTML</string>
+    <string name="datos_ejemplo">Datos de ejemplo</string>
+
+    <!-- Accesibilidad -->
+    <string name="cd_portada">Portada</string>
+    <string name="cd_reproducir">Reproducir</string>
+    <string name="cd_logo">Logo UTEQ</string>
+    <string name="cd_cambiar_perfil">Cambiar perfil</string>
+</resources>

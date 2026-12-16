@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Mapa de navegación
+    Inicio ─┬─ Noticias
+            ├─ Resúmenes semanales (videos)
+            ├─ Revistas ─┬─ Revista Mensual
+            │            └─ Revistas científicas → Ediciones → Artículos → Artículo HTML
+            ├─ Clientes → Detalle
+            ├─ Productos
+            └─ Redes sociales
+-->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.miapp.HomeFragment"
+        android:label="Inicio" />
+
+    <fragment
+        android:id="@+id/noticiasFragment"
+        android:name="com.example.miapp.NoticiasFragment"
+        android:label="Noticias UTEQ" />
+
+    <fragment
+        android:id="@+id/videosFragment"
+        android:name="com.example.miapp.VideosFragment"
+        android:label="Resúmenes semanales" />
+
+    <fragment
+        android:id="@+id/revistasFragment"
+        android:name="com.example.miapp.RevistasFragment"
+        android:label="Revistas UTEQ">
+        <action
+            android:id="@+id/action_revistas_to_mensual"
+            app:destination="@id/revistaMensualFragment" />
+        <action
+            android:id="@+id/action_revistas_to_journals"
+            app:destination="@id/journalsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/revistaMensualFragment"
+        android:name="com.example.miapp.RevistaMensualFragment"
+        android:label="Revista Mensual" />
+
+    <fragment
+        android:id="@+id/journalsFragment"
+        android:name="com.example.miapp.JournalsFragment"
+        android:label="Revistas científicas">
+        <action
+            android:id="@+id/action_journals_to_issues"
+            app:destination="@id/issuesFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/issuesFragment"
+        android:name="com.example.miapp.IssuesFragment"
+        android:label="Ediciones">
+        <action
+            android:id="@+id/action_issues_to_pubs"
+            app:destination="@id/pubsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/pubsFragment"
+        android:name="com.example.miapp.PubsFragment"
+        android:label="Artículos">
+        <action
+            android:id="@+id/action_pubs_to_html"
+            app:destination="@id/htmlFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/htmlFragment"
+        android:name="com.example.miapp.HtmlFragment"
+        android:label="Artículo" />
+
+    <fragment
+        android:id="@+id/clientesFragment"
+        android:name="com.example.miapp.ClientesFragment"
+        android:label="Clientes">
+        <action
+            android:id="@+id/action_clientes_to_detalle"
+            app:destination="@id/detalleFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detalleFragment"
+        android:name="com.example.miapp.DetalleFragment"
+        android:label="Detalle" />
+
+    <fragment
+        android:id="@+id/productosFragment"
+        android:name="com.example.miapp.ProductosFragment"
+        android:label="Productos" />
+
+    <fragment
+        android:id="@+id/tiktokFragment"
+        android:name="com.example.miapp.TikTokFragment"
+        android:label="Redes sociales" />
+</navigation>

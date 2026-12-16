@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Espaciado (escala de 4dp) -->
+    <dimen name="esp_xs">4dp</dimen>
+    <dimen name="esp_s">8dp</dimen>
+    <dimen name="esp_m">12dp</dimen>
+    <dimen name="esp_l">16dp</dimen>
+    <dimen name="esp_xl">24dp</dimen>
+
+    <!-- Esquinas -->
+    <dimen name="radio_tarjeta">16dp</dimen>
+    <dimen name="radio_hero">28dp</dimen>
+
+    <!-- Tamaños -->
+    <dimen name="alto_imagen_tarjeta">190dp</dimen>
+    <dimen name="icono_seccion">48dp</dimen>
+
+    <!-- Texto -->
+    <dimen name="txt_titulo_pantalla">20sp</dimen>
+    <dimen name="txt_titulo_tarjeta">17sp</dimen>
+    <dimen name="txt_cuerpo">14sp</dimen>
+    <dimen name="txt_meta">12sp</dimen>
+</resources>

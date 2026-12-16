@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Submenú de revistas: dos tarjetas horizontales (logo + nombre + descripción + ›) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo"
+    android:orientation="vertical">
+
+    <TextView
+        style="@style/Texto.Seccion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/esp_xl"
+        android:layout_marginTop="@dimen/esp_xl"
+        android:layout_marginBottom="@dimen/esp_s"
+        android:text="@string/elige_revista" />
+
+    <!-- Revista Mensual: datos desde Supabase -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardMensual"
+        style="@style/Tarjeta.Lista">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/esp_l">
+
+            <ImageView
+                android:layout_width="88dp"
+                android:layout_height="88dp"
+                android:background="@drawable/bg_logo"
+                android:backgroundTint="@color/uteq_green_light"
+                android:importantForAccessibility="no"
+                android:padding="@dimen/esp_s"
+                android:scaleType="fitCenter"
+                android:src="@drawable/logo_uteq_app" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/esp_l"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/Texto.TituloTarjeta"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/rev_mensual" />
+
+                <TextView
+                    style="@style/Texto.Cuerpo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/esp_xs"
+                    android:text="@string/rev_mensual_sub" />
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_chevron_right"
+                app:tint="@color/uteq_green" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Revistas científicas: servicios web (journals.php) -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardCientificas"
+        style="@style/Tarjeta.Lista">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/esp_l">
+
+            <ImageView
+                android:layout_width="88dp"
+                android:layout_height="88dp"
+                android:background="@drawable/bg_logo"
+                android:backgroundTint="@color/uteq_gold_light"
+                android:importantForAccessibility="no"
+                android:padding="@dimen/esp_s"
+                android:scaleType="fitCenter"
+                android:src="@drawable/escudo_uteq" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/esp_l"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/Texto.TituloTarjeta"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/rev_cientificas" />
+
+                <TextView
+                    style="@style/Texto.Cuerpo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/esp_xs"
+                    android:text="@string/rev_cientificas_sub" />
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_chevron_right"
+                app:tint="@color/uteq_green" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

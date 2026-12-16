@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mosaico de sección en Inicio (se crea uno por cada opción del menú del perfil) -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Tarjeta"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/esp_l">
+
+        <ImageView
+            android:id="@+id/imgSeccion"
+            android:layout_width="@dimen/icono_seccion"
+            android:layout_height="@dimen/icono_seccion"
+            android:background="@drawable/bg_icono_seccion"
+            android:importantForAccessibility="no"
+            android:padding="@dimen/esp_m"
+            app:tint="@color/uteq_green" />
+
+        <TextView
+            android:id="@+id/tvSeccion"
+            style="@style/Texto.TituloTarjeta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/esp_m"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvSeccionSub"
+            style="@style/Texto.Meta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

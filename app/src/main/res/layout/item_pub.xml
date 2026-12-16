@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Artículo (pubs.php): sección, título, autores, fecha, DOI y botones PDF / HTML -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Tarjeta.Lista">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/esp_l">
+
+        <TextView
+            android:id="@+id/tvPubSeccion"
+            style="@style/CategoriaNoticia"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/esp_s" />
+
+        <TextView
+            android:id="@+id/tvPubTitulo"
+            style="@style/Texto.TituloTarjeta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/tvPubAutores"
+            style="@style/Texto.Cuerpo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/esp_s"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/tvPubFecha"
+            style="@style/Texto.Meta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/esp_s"
+            android:drawableStart="@android:drawable/ic_menu_my_calendar" />
+
+        <TextView
+            android:id="@+id/tvPubDoi"
+            style="@style/Texto.Meta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:background="?attr/selectableItemBackground"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:paddingTop="@dimen/esp_xs"
+            android:paddingBottom="@dimen/esp_xs"
+            android:textColor="@color/uteq_green" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="@dimen/esp_m"
+            android:background="@color/borde" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/esp_s"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPdf"
+                style="@style/BotonContorno"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/esp_s"
+                android:layout_weight="1"
+                android:text="@string/pdf"
+                app:icon="@android:drawable/stat_sys_download" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnHtml"
+                style="@style/BotonContorno"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/html"
+                app:icon="@android:drawable/ic_menu_view" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/Texto.Meta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/esp_xs"
+            android:gravity="center"
+            android:text="@string/toca_resumen"
+            android:textColor="@color/texto_tenue"
+            android:textSize="11sp" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

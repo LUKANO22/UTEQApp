@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pastilla verde claro (categoría de la noticia) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/uteq_green_light" />
+    <corners android:radius="50dp" />
+</shape>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fondo degradado verde UTEQ de la cabecera del menú lateral -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="135"
+        android:endColor="@color/uteq_green"
+        android:startColor="@color/uteq_green_dark"
+        android:type="linear" />
+</shape>

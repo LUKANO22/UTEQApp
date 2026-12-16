@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===================== Tema de la app (Material 3) ===================== -->
+    <style name="Theme.MiApp" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/uteq_green</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/uteq_green_light</item>
+        <item name="colorOnPrimaryContainer">@color/uteq_green_dark</item>
+        <item name="colorSecondary">@color/uteq_gold</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/uteq_gold_light</item>
+        <item name="colorOnSecondaryContainer">@color/uteq_gold</item>
+        <item name="colorSurface">@color/superficie</item>
+        <item name="colorOnSurface">@color/texto_principal</item>
+        <item name="colorOnSurfaceVariant">@color/texto_secundario</item>
+        <item name="colorOutline">@color/borde</item>
+        <item name="android:colorBackground">@color/fondo</item>
+        <item name="android:windowBackground">@color/fondo</item>
+    </style>
+
+    <!-- ===================== Barra superior ===================== -->
+    <style name="BarraSuperior" parent="Widget.Material3.Toolbar">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">?attr/actionBarSize</item>
+        <item name="android:background">@color/uteq_green</item>
+        <item name="navigationIconTint">@color/white</item>
+        <item name="titleTextColor">@color/white</item>
+    </style>
+
+    <style name="TituloBarra">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/txt_titulo_pantalla</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- ===================== Tarjetas ===================== -->
+    <!-- Tarjeta base: blanca, borde fino y esquinas de 16dp -->
+    <style name="Tarjeta" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@color/superficie</item>
+        <item name="cardCornerRadius">@dimen/radio_tarjeta</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/borde</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <!-- Tarjeta de las listas (márgenes laterales comunes) -->
+    <style name="Tarjeta.Lista">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">@dimen/esp_l</item>
+        <item name="android:layout_marginEnd">@dimen/esp_l</item>
+        <item name="android:layout_marginTop">@dimen/esp_s</item>
+        <item name="android:layout_marginBottom">@dimen/esp_s</item>
+    </style>
+
+    <!-- Mosaico de sección en la pantalla de inicio (cuadrícula de 2 columnas) -->
+    <style name="Tarjeta.Seccion">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_gravity">fill</item>
+        <item name="android:layout_margin">@dimen/esp_s</item>
+    </style>
+
+    <!-- ===================== Textos ===================== -->
+    <style name="Texto" />
+
+    <style name="Texto.TituloTarjeta">
+        <item name="android:textColor">@color/texto_principal</item>
+        <item name="android:textSize">@dimen/txt_titulo_tarjeta</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Texto.Cuerpo">
+        <item name="android:textColor">@color/texto_secundario</item>
+        <item name="android:textSize">@dimen/txt_cuerpo</item>
+    </style>
+
+    <style name="Texto.Meta">
+        <item name="android:textColor">@color/texto_secundario</item>
+        <item name="android:textSize">@dimen/txt_meta</item>
+        <item name="android:drawablePadding">6dp</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+
+    <style name="Texto.Accion">
+        <item name="android:textColor">@color/uteq_green</item>
+        <item name="android:textSize">@dimen/txt_cuerpo</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Texto.Etiqueta">
+        <item name="android:textColor">@color/uteq_gold</item>
+        <item name="android:textSize">@dimen/txt_meta</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+
+    <!-- Encabezado de grupo ("Secciones", "Síguenos") -->
+    <style name="Texto.Seccion">
+        <item name="android:textColor">@color/texto_principal</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Pastilla de categoría sobre la tarjeta de noticia -->
+    <style name="CategoriaNoticia">
+        <item name="android:background">@drawable/bg_chip</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">3dp</item>
+        <item name="android:paddingBottom">3dp</item>
+        <item name="android:textColor">@color/uteq_green_dark</item>
+        <item name="android:textSize">@dimen/txt_meta</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- ===================== Botones ===================== -->
+    <!-- Botón principal tipo píldora -->
+    <style name="BotonMenu" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="backgroundTint">@color/uteq_green</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">28dp</item>
+    </style>
+
+    <!-- Botón con borde (PDF / HTML) -->
+    <style name="BotonContorno" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/uteq_green</item>
+        <item name="strokeColor">@color/uteq_green</item>
+        <item name="iconTint">@color/uteq_green</item>
+    </style>
+
+    <!-- Botón de red social (tonal) -->
+    <style name="BotonRed" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/uteq_green_dark</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="backgroundTint">@color/uteq_green_light</item>
+        <item name="iconTint">@color/uteq_green_dark</item>
+        <item name="iconSize">18dp</item>
+        <item name="iconPadding">6dp</item>
+    </style>
+
+    <!-- ===================== Otros ===================== -->
+    <!-- Foto de perfil circular del menú lateral -->
+    <style name="CirculoPerfil">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Esquinas redondeadas para portadas -->
+    <style name="EsquinasPortada">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">10dp</item>
+    </style>
+
+    <!-- Solo esquinas superiores redondeadas (imagen dentro de tarjeta) -->
+    <style name="EsquinasSuperiores">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">@dimen/radio_tarjeta</item>
+        <item name="cornerSizeTopRight">@dimen/radio_tarjeta</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+</resources>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Lista reutilizable (noticias, videos, revistas, clientes, productos…)
+    ├── Cabecera opcional (portada + revista/edición actual)
+    ├── Estado ("N elementos · Tocar para actualizar")
+    └── Lista + indicador de carga + mensaje vacío/error
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo"
+    android:orientation="vertical">
+
+    <!-- Cabecera opcional -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardCabecera"
+        style="@style/Tarjeta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/esp_l"
+        android:layout_marginTop="@dimen/esp_m"
+        android:layout_marginEnd="@dimen/esp_l"
+        android:clickable="false"
+        android:focusable="false"
+        android:visibility="gone"
+        app:cardBackgroundColor="@color/uteq_green_light"
+        app:strokeWidth="0dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/esp_m">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/imgCabecera"
+                android:layout_width="56dp"
+                android:layout_height="72dp"
+                android:layout_marginEnd="@dimen/esp_m"
+                android:background="@color/white"
+                android:contentDescription="@string/cd_portada"
+                android:scaleType="centerCrop"
+                app:shapeAppearanceOverlay="@style/EsquinasPortada" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvCabeceraTitulo"
+                    style="@style/Texto.TituloTarjeta"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:textColor="@color/uteq_green_dark"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/tvCabeceraSub"
+                    style="@style/Texto.Etiqueta"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/esp_xs" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Estado: conteo, carga y "Tocar para actualizar" -->
+    <TextView
+        android:id="@+id/tvEstado"
+        style="@style/Texto.Meta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackground"
+        android:paddingStart="@dimen/esp_xl"
+        android:paddingTop="@dimen/esp_m"
+        android:paddingEnd="@dimen/esp_xl"
+        android:paddingBottom="@dimen/esp_xs" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingBottom="@dimen/esp_l" />
+
+        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:id="@+id/progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:indeterminate="true"
+            android:visibility="gone"
+            app:indicatorColor="@color/uteq_green"
+            app:trackColor="@color/uteq_green_light" />
+
+        <TextView
+            android:id="@+id/tvVacio"
+            style="@style/Texto.Cuerpo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:background="?attr/selectableItemBackground"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:padding="@dimen/esp_xl"
+            android:textSize="15sp"
+            android:visibility="gone" />
+    </FrameLayout>
+</LinearLayout>

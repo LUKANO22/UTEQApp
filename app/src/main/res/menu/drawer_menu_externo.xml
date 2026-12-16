@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Menú del perfil VISITANTE EXTERNO -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/homeFragment"
+            android:icon="@drawable/ic_home"
+            android:title="Bienvenido a la UTEQ" />
+        <item
+            android:id="@+id/noticiasFragment"
+            android:icon="@drawable/ic_noticias"
+            android:title="Noticias UTEQ" />
+        <item
+            android:id="@+id/videosFragment"
+            android:icon="@drawable/ic_videos"
+            android:title="Resúmenes semanales" />
+        <item
+            android:id="@+id/revistasFragment"
+            android:icon="@drawable/ic_revistas"
+            android:title="Revistas UTEQ" />
+        <item
+            android:id="@+id/productosFragment"
+            android:icon="@drawable/ic_inventory"
+            android:title="Servicios y productos" />
+        <item
+            android:id="@+id/tiktokFragment"
+            android:icon="@drawable/ic_tiktok"
+            android:title="Redes sociales" />
+    </group>
+</menu>

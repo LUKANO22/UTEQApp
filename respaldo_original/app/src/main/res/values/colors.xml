@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#0F5132</color>
+    <color name="brand_primary_dark">#083320</color>
+    <color name="brand_accent">#198754</color>
+    <color name="brand_surface">#F4F7F5</color>
+    <color name="brand_card">#FFFFFF</color>
+    <color name="brand_pill_active">#D1E7DD</color>
+    <color name="text_primary">#141C18</color>
+    <color name="text_secondary">#526058</color>
+    <color name="white">#FFFFFF</color>
+</resources>

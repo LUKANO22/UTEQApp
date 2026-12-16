@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Marca UTEQ -->
+    <color name="uteq_green">#0B7A1A</color>
+    <color name="uteq_green_dark">#064E10</color>
+    <color name="uteq_green_light">#E3F1E5</color>
+    <color name="uteq_yellow">#F2C200</color>
+    <color name="uteq_gold">#8A6D00</color>
+    <color name="uteq_gold_light">#FFF4CC</color>
+
+    <!-- Superficies -->
+    <color name="fondo">#F5F7F5</color>
+    <color name="superficie">#FFFFFF</color>
+    <color name="borde">#E1E7E2</color>
+    <color name="placeholder">#DDE5DD</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparente">#00000000</color>
+    <color name="velo_oscuro">#8C000000</color>
+
+    <!-- Texto -->
+    <color name="texto_principal">#1B2A1F</color>
+    <color name="texto_secundario">#5B6B5F</color>
+    <color name="texto_tenue">#8A968D</color>
+
+    <!-- Nombres usados por el diseño anterior (apuntan a la nueva paleta) -->
+    <color name="brand_primary">#0B7A1A</color>
+    <color name="brand_primary_dark">#064E10</color>
+    <color name="brand_accent">#0B7A1A</color>
+    <color name="brand_surface">#F5F7F5</color>
+    <color name="brand_card">#FFFFFF</color>
+    <color name="brand_pill_active">#E3F1E5</color>
+    <color name="text_primary">#1B2A1F</color>
+    <color name="text_secondary">#5B6B5F</color>
+</resources>
